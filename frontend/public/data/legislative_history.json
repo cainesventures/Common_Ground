@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T00:40:53.237942Z",
+  "generated_at": "2026-11-27T14:02:57.570820Z",
   "years_covered": {
     "from": 2000,
     "to": 2026
@@ -27,7 +27,7 @@
       "note": "2,626 bills"
     }
   ],
-  "narrative": "Over the past 27 years, the Philadelphia City Council has introduced a staggering 8,742 bills, with an average of 324 bills per year. This vast dataset reveals the inner workings of the council, providing a window into the city's priorities and challenges. From 2000 to 2026, the council has tackled an array of issues, with some themes emerging as constants – like the dominance of zoning, planning, and infrastructure in the legislative agenda.\n\nAs we delve into the data, we see that zoning has consistently topped the list of issue areas, with a total of 2,626 bills introduced over the years. Planning has come in second, with 1,949 bills, followed closely by infrastructure, housing, and transportation. Notably, a significant 79% of closed bills have been signed into law, indicating a relatively efficient legislative process. The data also reveals a striking trend: despite the high bill count, only 361 bills have drawn at least one Nay vote across all years, suggesting that the council often works in a bipartisan or unanimous manner. This speaks to the council's ability to build consensus and pass legislation with broad support.\n\nThis wealth of data offers a unique opportunity for civic engagement and informed decision-making. By examining the council's legislative priorities and voting patterns, Philadelphians can gain a deeper understanding of the issues affecting their city. Armed with this knowledge, residents can hold their elected officials accountable and demand more transparency and representation. By tracking legislation and participating in the democratic process, Philadelphians can shape the future of their city and ensure that it reflects their values and needs.",
+  "narrative": "Over the past 27 years, the Philadelphia City Council has introduced an astonishing 8,742 bills, averaging a staggering 324 bills per year. This remarkable record of legislative activity spans two decades, offering a unique lens into the city's most pressing issues and the evolution of the council's priorities. From zoning and planning to infrastructure and housing, the bills introduced by council members have shaped the city's landscape and policies, impacting the lives of Philadelphians in countless ways.\n\nAs we delve into the data, several key trends emerge. Zoning has dominated the council's agenda, with a whopping 2,626 bills introduced over the years, followed closely by planning (1,949 bills) and infrastructure (1,542 bills). The 79% pass rate suggests that council members have generally been able to work together to turn bills into laws, with a notable exception being the 361 bills that drew at least one Nay vote across all years combined – a testament to the council's ability to compromise. The rarity of contested votes, with an average of just over one per year, underscores the council's willingness to work collaboratively.\n\nSo, what does this data reveal about the importance of civic engagement? By tracking legislation, Philadelphians can stay informed about the issues that matter most to their community. With this data, residents can hold their elected officials accountable for their actions and demand greater transparency and representation. Moreover, this information can serve as a catalyst for change, empowering citizens to mobilize and advocate for policies that benefit their neighborhoods and communities. By engaging with the data and the legislative process, Philadelphians can make their voices heard and shape the future of their city.",
   "top_issues": [
     {
       "tag": "zoning",
@@ -6671,12 +6671,14 @@
     {
       "year": 2026,
       "is_partial": true,
-      "headline": "Council Delivers Packed Agenda in 2026 Legislative Session",
-      "narrative": "Philadelphia City Council made significant strides in 2026, introducing 277 bills with 133 signed into law. The median days from introduction to becoming law was 42, a relatively quick turnaround. Zoning and infrastructure dominated the agenda, with 110 and 31 bills respectively. Notable shifts in issue areas include land use, development, and public safety seeing increases, while planning, housing, and land-use saw declines. The lack of contested votes is striking, with every roll call this year being unanimous.\n\nThe year's top bills tackled pressing issues like immigration rights, police accountability, and budget planning. The proposed city budget for Fiscal Year 2027 allocated funds for various initiatives. The passage of bills protecting immigrant rights, requiring police identification, and severing ties with immigration enforcement agencies highlight the council's focus on social justice. The six-year capital program approved for 2027-2032 totals $22.1 billion for infrastructure and development projects.",
+      "headline": "Council Tackles Budget, Immigration, and Transparency",
+      "narrative": "This year, Philadelphia City Council has seen a significant focus on budgeting and finance, with a proposed $4 billion budget for Fiscal Year 2027 dominating the agenda. The council has also introduced and signed into law several bills aimed at protecting immigrant rights and increasing transparency within city law enforcement. With 133 bills signed into law and only 2 failing to pass, council members have shown a high level of cooperation and consensus, with every roll call vote being unanimous this year. Looking at the data, it's clear that the council's priorities have shifted in some areas - land use, development, and public safety have all seen increased attention, while planning, housing, and land-use have seen a decline in focus.\n\nThe council's productivity is also evident in the median days from introduction to becoming law, which has dropped to 42 days. Council President Johnson has been the most active sponsor, introducing 51 bills, followed closely by Councilmember Young with 30 bills. The top issue areas of zoning, infrastructure, and planning reflect the city's ongoing efforts to balance growth and development with the needs of existing communities.",
       "key_themes": [
-        "Zoning and infrastructure lead",
-        "Social justice on rise",
-        "Uncontested votes a first"
+        "Budget and Finance",
+        "Immigrant Rights",
+        "Increased Transparency",
+        "Council Productivity",
+        "Shifts in Focus"
       ],
       "stats": {
         "year": 2026,
@@ -6847,7 +6849,7 @@
         }
       ],
       "contested_bills": [],
-      "generated_at": "2026-11-27T00:40:30.499213Z"
+      "generated_at": "2026-11-27T14:02:35.373854Z"
     }
   ]
 }
