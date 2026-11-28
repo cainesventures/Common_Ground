@@ -10,6 +10,16 @@ const nextConfig: NextConfig = {
   env: {
     BACKEND_CACHE_KEY: backendCacheKey,
   },
+  // Next's default "HTML-limited bots" list (Applebot, Bingbot, DuckDuckBot,
+  // Google-* fetchers, Discordbot, facebookexternalhit, ...) makes Vercel skip
+  // the pre-built bill page for those user agents and render it fresh, and
+  // every fresh render is an ISR write (Nov 28 2026: ~2-5K writes/day against
+  // the 200K Hobby cap). Measured on prod: Discordbot/Telegram = BYPASS,
+  // Iframely/Bluesky/browser = PRERENDER. Our pages already put title,
+  // canonical, OG and JSON-LD in <head> for every user agent, so bots lose
+  // nothing by getting the same HTML as browsers. A literal that no real UA
+  // contains, rather than a lookahead, in case the CDN's regex engine lacks it.
+  htmlLimitedBots: /^__no_html_limited_bots__$/,
   experimental: {
     // ~8,700 bill pages are built from the one Railway instance. A failed
     // backend lookup fails its page (lib/backend.ts); retry before failing
