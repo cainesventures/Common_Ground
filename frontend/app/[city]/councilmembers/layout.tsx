@@ -14,10 +14,18 @@ export async function generateMetadata({
   const config = getCityConfig(city)
   if (!config) return {}
 
-  const title = `${config.fullCouncilName} Members`
+  // Search Console (Nov-Dec 2026): ~1,500 impressions at position ~11, 3
+  // clicks. The queries are "list", "how many" and "find my council member",
+  // so the snippet now answers the count and points at the address lookup.
+  const seats =
+    config.atLargeCount > 0
+      ? `${config.districtCount} district seats and ${config.atLargeCount} at-large`
+      : `${config.districtCount} district seats`
+  const title = `All ${config.totalMembers} ${config.fullCouncilName} Members, by District`
   const description =
-    `All ${config.totalMembers} ${config.fullCouncilName} members: district maps, ` +
-    `voting records, sponsored bills and contact details.`
+    `Find your council member by address. All ${config.totalMembers} ` +
+    `${config.fullCouncilName} members (${seats}), with how each one votes ` +
+    `and the bills they sponsor.`
   const canonical = siteUrl(`/${city}/councilmembers`)
 
   return {

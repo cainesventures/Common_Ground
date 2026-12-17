@@ -153,7 +153,7 @@ export default function CouncilmembersClient({ initialMembers }: { initialMember
   return (
     <div className="max-w-3xl space-y-8">
       <div>
-        <h1 className="text-2xl font-bold tracking-tight">{CITY.fullCouncilName}</h1>
+        <h1 className="text-2xl font-bold tracking-tight">{CITY.fullCouncilName} Members</h1>
         <p className="text-muted-foreground mt-1">
           {CITY.totalMembers} members
           {CITY.atLargeCount > 0
