@@ -10,6 +10,7 @@ which is publicly accessible at:
 
 import asyncio
 import logging
+import os
 import re
 from datetime import datetime
 from typing import Any, Dict, List, Optional
@@ -140,7 +141,18 @@ class PhilaLegistarScraper:
     """Scrapes Philadelphia City Council legislation from phila.legistar.com."""
 
     def __init__(self, headless: bool = True):
-        self.headless = headless
+        # Since ~Dec 8 2026 phila.legistar.com (Akamai) answers headless
+        # Chromium with 403 "Access Denied", whatever the User-Agent; a headed
+        # browser gets the normal page. So the `headless` argument is ignored
+        # and every launch is headed, with the window parked off-screen.
+        # LEGISTAR_HEADLESS=1 restores headless if Akamai ever relents.
+        self.headless = os.getenv("LEGISTAR_HEADLESS") == "1"
+
+    def _launch(self, p: Any) -> Any:
+        return p.chromium.launch(
+            headless=self.headless,
+            args=[] if self.headless else ["--window-position=-32000,-32000"],
+        )
 
     def _apply_filters_and_search(self, page: Any) -> None:
         """Set Type=Bill, Year=All Years, then click Search. Shared by list and export methods."""
@@ -173,7 +185,7 @@ class PhilaLegistarScraper:
         from playwright.sync_api import sync_playwright
 
         with sync_playwright() as p:
-            browser = p.chromium.launch(headless=self.headless)
+            browser = self._launch(p)
             page = browser.new_page()
             try:
                 logger.info("Loading Legistar for bulk Excel export ...")
@@ -312,7 +324,7 @@ class PhilaLegistarScraper:
         stopped_early = False
 
         with sync_playwright() as p:
-            browser = p.chromium.launch(headless=self.headless)
+            browser = self._launch(p)
             page = browser.new_page()
 
             try:
@@ -442,7 +454,7 @@ class PhilaLegistarScraper:
         url = f"{BASE_URL}/LegislationDetail.aspx?ID={matter_id}&GUID={guid}"
 
         with sync_playwright() as p:
-            browser = p.chromium.launch(headless=self.headless)
+            browser = self._launch(p)
             page = browser.new_page()
             try:
                 # Use "load" instead of "networkidle" — detail pages have slow analytics scripts
@@ -531,7 +543,7 @@ class PhilaLegistarScraper:
         matter_id = guid = None
 
         with sync_playwright() as p:
-            browser = p.chromium.launch(headless=self.headless)
+            browser = self._launch(p)
             page = browser.new_page()
             try:
                 page.goto(f"{BASE_URL}/Legislation.aspx", wait_until="networkidle", timeout=30000)
@@ -612,7 +624,7 @@ class PhilaLegistarScraper:
         result: Dict[str, str] = {}
 
         with sync_playwright() as p:
-            browser = p.chromium.launch(headless=self.headless)
+            browser = self._launch(p)
             page = browser.new_page()
             try:
                 logger.info("Loading Legistar for matter→guid map …")
@@ -746,7 +758,7 @@ class PhilaLegistarScraper:
                 return agenda_file_numbers("".join(self.text_chunks))
 
         with sync_playwright() as p:
-            browser = p.chromium.launch(headless=self.headless)
+            browser = self._launch(p)
             page = browser.new_page()
             try:
                 logger.info("Loading Legistar Calendar ...")
@@ -835,7 +847,7 @@ class PhilaLegistarScraper:
         votes: List[Dict[str, Any]] = []
 
         with sync_playwright() as p:
-            browser = p.chromium.launch(headless=self.headless)
+            browser = self._launch(p)
             page = browser.new_page()
             try:
                 page.goto(detail_url, wait_until="domcontentloaded", timeout=30000)
