@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-11-27T14:02:57.570820Z",
+  "generated_at": "2026-12-17T01:30:11.676561Z",
   "years_covered": {
     "from": 2000,
     "to": 2026
   },
-  "total_bills": 8742,
+  "total_bills": 8756,
   "key_stats": [
     {
       "label": "Bills Introduced",
-      "value": "8,742",
+      "value": "8,756",
       "note": "2000–2026"
     },
     {
       "label": "Signed into Law",
-      "value": "6,735",
+      "value": "6,778",
       "note": "79% of closed bills"
     },
     {
       "label": "Active Bills",
-      "value": "217",
+      "value": "186",
       "note": "pending this council term"
     },
     {
@@ -27,7 +27,7 @@
       "note": "2,626 bills"
     }
   ],
-  "narrative": "Over the past 27 years, the Philadelphia City Council has introduced an astonishing 8,742 bills, averaging a staggering 324 bills per year. This remarkable record of legislative activity spans two decades, offering a unique lens into the city's most pressing issues and the evolution of the council's priorities. From zoning and planning to infrastructure and housing, the bills introduced by council members have shaped the city's landscape and policies, impacting the lives of Philadelphians in countless ways.\n\nAs we delve into the data, several key trends emerge. Zoning has dominated the council's agenda, with a whopping 2,626 bills introduced over the years, followed closely by planning (1,949 bills) and infrastructure (1,542 bills). The 79% pass rate suggests that council members have generally been able to work together to turn bills into laws, with a notable exception being the 361 bills that drew at least one Nay vote across all years combined – a testament to the council's ability to compromise. The rarity of contested votes, with an average of just over one per year, underscores the council's willingness to work collaboratively.\n\nSo, what does this data reveal about the importance of civic engagement? By tracking legislation, Philadelphians can stay informed about the issues that matter most to their community. With this data, residents can hold their elected officials accountable for their actions and demand greater transparency and representation. Moreover, this information can serve as a catalyst for change, empowering citizens to mobilize and advocate for policies that benefit their neighborhoods and communities. By engaging with the data and the legislative process, Philadelphians can make their voices heard and shape the future of their city.",
+  "narrative": "Over 27 years, the Philadelphia City Council has introduced a staggering 8,756 bills, with an average of 324 bills per year. This extensive dataset offers a unique window into the legislative history of the city, revealing trends, priorities, and the pulse of civic debate. From 2000 to 2026, a partial year, the council has passed 6,778 bills, an impressive 79% of the total bills introduced.\n\nAs the data reveals, zoning has dominated the council's agenda for nearly three decades, with 2,626 bills introduced in this area alone. However, other issues have also taken center stage over the years. In the early 2000s, planning was a top priority, with 294 bills introduced in 2000, and infrastructure started to gain traction around the same time. In 2010, housing emerged as a key issue, while the COVID-19 pandemic led to a decline in zoning bills in 2020. The council's productivity has remained relatively consistent, with 186 bills currently active. The rarity of contested votes – only 361 across all years combined – suggests that the council often works in a bipartisan manner.\n\nThis dataset offers a powerful tool for civic engagement, enabling residents to track the council's activities and hold them accountable. By examining the trends and priorities over the years, Philadelphians can better understand the council's focus and make informed decisions about which issues to advocate for. The data also highlights the importance of monitoring legislation and tracking how bills become laws. With this information, residents can demand more transparency and participation in the democratic process, ensuring that their voices are heard and their concerns addressed.",
   "top_issues": [
     {
       "tag": "zoning",
@@ -73,7 +73,7 @@
     },
     {
       "name": "Councilmember Squilla",
-      "count": 643
+      "count": 645
     },
     {
       "name": "Councilmember Clarke",
@@ -6671,25 +6671,23 @@
     {
       "year": 2026,
       "is_partial": true,
-      "headline": "Council Tackles Budget, Immigration, and Transparency",
-      "narrative": "This year, Philadelphia City Council has seen a significant focus on budgeting and finance, with a proposed $4 billion budget for Fiscal Year 2027 dominating the agenda. The council has also introduced and signed into law several bills aimed at protecting immigrant rights and increasing transparency within city law enforcement. With 133 bills signed into law and only 2 failing to pass, council members have shown a high level of cooperation and consensus, with every roll call vote being unanimous this year. Looking at the data, it's clear that the council's priorities have shifted in some areas - land use, development, and public safety have all seen increased attention, while planning, housing, and land-use have seen a decline in focus.\n\nThe council's productivity is also evident in the median days from introduction to becoming law, which has dropped to 42 days. Council President Johnson has been the most active sponsor, introducing 51 bills, followed closely by Councilmember Young with 30 bills. The top issue areas of zoning, infrastructure, and planning reflect the city's ongoing efforts to balance growth and development with the needs of existing communities.",
+      "headline": "City Council Dominates Budget, Immigration, and Safety Debates",
+      "narrative": "Philadelphia City Council had a busy year, with 291 bills introduced in 2026. The most active sponsors were Council President Johnson, Councilmember Young, and Councilmember Squilla. The top issue areas were zoning, infrastructure, planning, transportation, business, and finance. Zoning dominated the agenda, with 110 bills introduced, followed closely by infrastructure with 31 bills. In contrast, planning saw a significant decline in bills introduced, with a 47% decrease from the prior year. This shift suggests a potential shift in the city's priorities. Another notable trend is the rise of land use, development, and public safety bills, indicating a growing focus on these areas.\n\nThe council's work on immigration and public safety was particularly notable. Several bills aimed at protecting immigrant rights were signed into law, including measures to prevent police from enforcing federal immigration laws and requiring police to display their IDs while on duty. These bills reflect the city's ongoing efforts to balance public safety with immigrant rights and protections. Interestingly, every roll call vote this year was unanimous, suggesting a high degree of consensus on key issues.",
       "key_themes": [
-        "Budget and Finance",
-        "Immigrant Rights",
-        "Increased Transparency",
-        "Council Productivity",
-        "Shifts in Focus"
+        "Zoning Dominates Agenda",
+        "Immigration and Safety Bills Signed",
+        "Council Priorities Shift"
       ],
       "stats": {
         "year": 2026,
-        "total": 277,
-        "delta_vs_prior": -25,
-        "signed": 133,
-        "failed": 2,
+        "total": 291,
+        "delta_vs_prior": -11,
+        "signed": 175,
+        "failed": 4,
         "vetoed": 0,
         "died_in_committee": 0,
-        "still_pending": 128,
-        "pass_rate": 0.985,
+        "still_pending": 86,
+        "pass_rate": 0.978,
         "median_days_to_passage": 42,
         "top_tags": [
           {
@@ -6764,7 +6762,7 @@
         "top_sponsors": [
           {
             "name": "Council President Johnson",
-            "count": 51
+            "count": 52
           },
           {
             "name": "Councilmember Young",
@@ -6772,15 +6770,15 @@
           },
           {
             "name": "Councilmember Squilla",
-            "count": 24
+            "count": 26
           },
           {
             "name": "Councilmember Jones",
-            "count": 22
+            "count": 24
           },
           {
             "name": "Councilmember Bass",
-            "count": 17
+            "count": 21
           }
         ],
         "contested_count": 0
@@ -6849,7 +6847,7 @@
         }
       ],
       "contested_bills": [],
-      "generated_at": "2026-11-27T14:02:35.373854Z"
+      "generated_at": "2026-12-17T01:29:49.171060Z"
     }
   ]
 }
