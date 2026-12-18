@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:30:11.676561Z",
+  "generated_at": "2026-12-18T01:48:54.699401Z",
   "years_covered": {
     "from": 2000,
     "to": 2026
@@ -27,7 +27,7 @@
       "note": "2,626 bills"
     }
   ],
-  "narrative": "Over 27 years, the Philadelphia City Council has introduced a staggering 8,756 bills, with an average of 324 bills per year. This extensive dataset offers a unique window into the legislative history of the city, revealing trends, priorities, and the pulse of civic debate. From 2000 to 2026, a partial year, the council has passed 6,778 bills, an impressive 79% of the total bills introduced.\n\nAs the data reveals, zoning has dominated the council's agenda for nearly three decades, with 2,626 bills introduced in this area alone. However, other issues have also taken center stage over the years. In the early 2000s, planning was a top priority, with 294 bills introduced in 2000, and infrastructure started to gain traction around the same time. In 2010, housing emerged as a key issue, while the COVID-19 pandemic led to a decline in zoning bills in 2020. The council's productivity has remained relatively consistent, with 186 bills currently active. The rarity of contested votes – only 361 across all years combined – suggests that the council often works in a bipartisan manner.\n\nThis dataset offers a powerful tool for civic engagement, enabling residents to track the council's activities and hold them accountable. By examining the trends and priorities over the years, Philadelphians can better understand the council's focus and make informed decisions about which issues to advocate for. The data also highlights the importance of monitoring legislation and tracking how bills become laws. With this information, residents can demand more transparency and participation in the democratic process, ensuring that their voices are heard and their concerns addressed.",
+  "narrative": "Over the past 27 years, the City Council has introduced an astonishing 8,756 bills, with an average of 324 per year. This trove of data spans from 2000 to 2026, with 6,778 of those bills becoming law – a remarkable 79% pass rate. This wealth of information provides a unique window into the city's legislative priorities and the inner workings of the Council.\n\nAs the data reveals, zoning has been the dominant issue area, with 2,626 bills introduced over the years, closely followed by planning (1,949 bills), infrastructure (1,542 bills), and housing (1,257 bills). The Council's focus has shifted over the years, with planning emerging as the top issue in 2000 and 2002, before giving way to zoning's enduring dominance. The rarity of contested votes – only 361 bills drew at least one Nay vote across all years combined – suggests that the Council often works in a bipartisan or consensus-driven manner, with most bills passing unanimously.\n\nThis data is not merely a historical record, but a tool for civic engagement. By tracking legislation, Philadelphians can hold their elected officials accountable and stay informed about the issues that shape their city. With 186 bills currently active, the Council's work continues to evolve, and this data provides a foundation for understanding the trends and priorities of the past. By leveraging this information, citizens can participate more meaningfully in the democratic process, ensuring that their voices are heard and their interests are represented.",
   "top_issues": [
     {
       "tag": "zoning",
@@ -6671,12 +6671,12 @@
     {
       "year": 2026,
       "is_partial": true,
-      "headline": "City Council Dominates Budget, Immigration, and Safety Debates",
-      "narrative": "Philadelphia City Council had a busy year, with 291 bills introduced in 2026. The most active sponsors were Council President Johnson, Councilmember Young, and Councilmember Squilla. The top issue areas were zoning, infrastructure, planning, transportation, business, and finance. Zoning dominated the agenda, with 110 bills introduced, followed closely by infrastructure with 31 bills. In contrast, planning saw a significant decline in bills introduced, with a 47% decrease from the prior year. This shift suggests a potential shift in the city's priorities. Another notable trend is the rise of land use, development, and public safety bills, indicating a growing focus on these areas.\n\nThe council's work on immigration and public safety was particularly notable. Several bills aimed at protecting immigrant rights were signed into law, including measures to prevent police from enforcing federal immigration laws and requiring police to display their IDs while on duty. These bills reflect the city's ongoing efforts to balance public safety with immigrant rights and protections. Interestingly, every roll call vote this year was unanimous, suggesting a high degree of consensus on key issues.",
+      "headline": "Council's Busy 2026 Sees New Laws and Trends Emerge",
+      "narrative": "Philadelphia City Council's 2026 legislative activity is marked by a decrease in introduced bills compared to the previous year, but still saw a significant number of laws passed. With 291 bills introduced, 175 were signed into law, and 86 remain pending. The top issue areas this year include zoning, infrastructure, planning, transportation, and business. Notably, land use, development, and unknown issues saw increases, while planning, housing, and land-use saw declines. The median days from introduction to becoming law was 42 days, with 98% of bills that reached a final vote becoming law.\n\nThe city's focus on public safety and immigrant rights is evident in several key bills, including those protecting immigrant rights and requiring police to identify themselves lawfully. The unanimous votes on all bills suggest a high level of agreement among council members. Council President Johnson and Councilmembers Young and Squilla led the charge with the most introduced bills.",
       "key_themes": [
-        "Zoning Dominates Agenda",
-        "Immigration and Safety Bills Signed",
-        "Council Priorities Shift"
+        "Zoning Dominates Council Agenda",
+        "Public Safety Laws Passed",
+        "Unanimous Votes Continue"
       ],
       "stats": {
         "year": 2026,
@@ -6847,7 +6847,7 @@
         }
       ],
       "contested_bills": [],
-      "generated_at": "2026-12-17T01:29:49.171060Z"
+      "generated_at": "2026-12-18T01:48:34.383405Z"
     }
   ]
 }
