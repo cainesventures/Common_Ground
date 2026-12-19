@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:54:53.343630Z",
+  "generated_at": "2026-12-19T14:02:49.620912Z",
   "years_covered": {
     "from": 2000,
     "to": 2026
@@ -27,7 +27,7 @@
       "note": "2,626 bills"
     }
   ],
-  "narrative": "Over the past 27 years, the Philadelphia City Council has churned out a staggering 8,756 bills, with an average of 324 introduced each year. From zoning and planning to infrastructure and housing, these legislative efforts represent the collective vision of our city's leaders. This monumental dataset offers a unique window into the inner workings of our city government, revealing trends, patterns, and areas of consensus.\n\nAs we delve into the data, we see that zoning has been the dominant issue, with a whopping 2,626 bills introduced over the years, followed closely by planning with 1,949 bills. The 79% pass rate for bills signed into law suggests a relatively smooth process, with only 361 bills drawing at least one Nay vote across all years. This trend of minimal contested votes is striking, with an average of only 9 contested votes per year. Notable eras include the record-breaking years of 2002 and 2007, which saw significant legislative activity and notable milestones, such as the passage of historic budget and zoning reforms.\n\nThis data offers a unique opportunity for Philadelphians to engage with their government and demand more transparency and accountability. By tracking legislation and identifying trends, residents can hold their elected officials accountable and inform their own advocacy efforts. With over 6,700 laws passed, this data represents a rich tapestry of city policies and priorities. As we move forward, we encourage citizens to explore these findings, identify areas of interest, and use this knowledge to shape the future of our city.",
+  "narrative": "Over the past 27 years, the City Council of Philadelphia has introduced a staggering 8,756 bills, with an average of 324 bills per year. This vast dataset, which spans from 2000 to 2026, offers a unique glimpse into the legislative activities of the city's governing body. The sheer scale of this data is a testament to the council's tireless efforts to shape the city's laws and policies.\n\nAs we delve into the summaries of each year, several trends and arcs emerge. Zoning and planning issues have dominated the council's agenda, with 2,626 zoning-related bills introduced over the past 27 years. This focus on land-use regulations has been a constant theme, with zoning topping the list of issue areas in 20 out of the 27 years. Meanwhile, issues like infrastructure, housing, and transportation have also received significant attention, although their prominence has waxed and waned over time. The 79% pass rate and the relatively low number of contested votes (361 across all years) suggest a collaborative and efficient legislative process, where compromises are often reached.\n\nThis dataset holds significant value for Philadelphians who want to stay informed about the laws and policies that shape their city. By tracking legislative activity, citizens can identify emerging issues, hold elected officials accountable, and participate in the democratic process. The data reveals that zoning laws, in particular, have been a contentious and evolving area of policy, with the council adapting to changing city needs and priorities. By engaging with this information, Philadelphians can better understand how their city works and what policies might affect their lives.",
   "top_issues": [
     {
       "tag": "zoning",
@@ -6671,12 +6671,12 @@
     {
       "year": 2026,
       "is_partial": true,
-      "headline": "City Council Makes Strides with 175 Signed Laws",
-      "narrative": "This year, Philadelphia City Council introduced 291 bills, a slight decrease from the previous year. Zoning, infrastructure, and planning dominated the agenda, with 110 zoning-related bills introduced. Some of the top issues on the rise include land use (+19) and public safety (+12), while planning, housing, and land-use saw significant declines. The council's productivity is evident in the median days from introduction to becoming law, which averaged 42 days. With 98% of bills that reached a final vote becoming law, Council President Johnson and Councilmember Young led the charge with 52 and 30 bills, respectively. Notably, all 175 signed laws were unanimous, with no contested votes throughout the year.\n\nPhiladelphia's residents will benefit from the passage of high-impact bills like the City Budget for Next Year and the Protecting Immigrant Rights at City Facilities and Streets. These measures will shape the city's future infrastructure and public safety initiatives. Overall, the council's 2026 legislative session has shown promise in tackling pressing issues and fostering a more transparent and accountable government.",
+      "headline": "Philadelphia City Council Sees Unprecedented Productivity",
+      "narrative": "This year, Philadelphia City Council introduced 291 bills, a decrease of 11 from the previous year. But the real story is what got through - 175 bills became law, with 98% of those that made it to a final vote passing. The median time from introduction to law was 42 days, a pace that suggests the council is streamlining its process. Zoning, infrastructure, and planning dominated the agenda, with zoning topping the list at 110 bills. But some areas saw a significant drop in attention: planning bills decreased by 47, housing by 46, and land-use by 33, compared to the previous year. On the other hand, land use, development, and public safety saw a notable increase in attention. \n\nOne notable trend this year is the lack of controversy - every roll call was unanimous, with no bills drawing a single Nay vote. This could indicate a council in lockstep, but it's also possible that contentious issues were sidestepped or tabled. Either way, the lack of conflict is an unusual note in an otherwise active year.",
       "key_themes": [
         "Zoning Dominates Agenda",
-        "Productive Council Sees 175 Laws",
-        "Rise of Public Safety"
+        "Unprecedented Legislative Productivity",
+        "Public Safety Gains Attention"
       ],
       "stats": {
         "year": 2026,
@@ -6847,7 +6847,7 @@
         }
       ],
       "contested_bills": [],
-      "generated_at": "2026-12-18T12:54:33.702889Z"
+      "generated_at": "2026-12-19T14:02:28.666787Z"
     }
   ]
 }
