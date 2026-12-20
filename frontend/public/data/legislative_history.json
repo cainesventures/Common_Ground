@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:02:49.620912Z",
+  "generated_at": "2026-12-20T22:11:44.885348Z",
   "years_covered": {
     "from": 2000,
     "to": 2026
@@ -27,7 +27,7 @@
       "note": "2,626 bills"
     }
   ],
-  "narrative": "Over the past 27 years, the City Council of Philadelphia has introduced a staggering 8,756 bills, with an average of 324 bills per year. This vast dataset, which spans from 2000 to 2026, offers a unique glimpse into the legislative activities of the city's governing body. The sheer scale of this data is a testament to the council's tireless efforts to shape the city's laws and policies.\n\nAs we delve into the summaries of each year, several trends and arcs emerge. Zoning and planning issues have dominated the council's agenda, with 2,626 zoning-related bills introduced over the past 27 years. This focus on land-use regulations has been a constant theme, with zoning topping the list of issue areas in 20 out of the 27 years. Meanwhile, issues like infrastructure, housing, and transportation have also received significant attention, although their prominence has waxed and waned over time. The 79% pass rate and the relatively low number of contested votes (361 across all years) suggest a collaborative and efficient legislative process, where compromises are often reached.\n\nThis dataset holds significant value for Philadelphians who want to stay informed about the laws and policies that shape their city. By tracking legislative activity, citizens can identify emerging issues, hold elected officials accountable, and participate in the democratic process. The data reveals that zoning laws, in particular, have been a contentious and evolving area of policy, with the council adapting to changing city needs and priorities. By engaging with this information, Philadelphians can better understand how their city works and what policies might affect their lives.",
+  "narrative": "Over the past 27 years, the Philadelphia City Council has introduced a staggering 8,756 bills, averaging 324 per year. This vast dataset paints a vivid picture of the city's legislative landscape, offering a unique glimpse into the council's priorities, debates, and accomplishments. From zoning and planning to infrastructure and housing, the numbers reveal a complex and ever-changing tapestry of issues that have shaped the city's development.\n\nAs the years unfold, a clear pattern emerges: zoning has consistently dominated the council's agenda, with 2,626 bills introduced on the topic alone. However, other issues have waxed and waned in prominence, reflecting shifting priorities and concerns. Planning, infrastructure, and housing have all seen significant attention, while finance, business, and land-use have also played important roles. The council's 79% pass rate suggests a relatively efficient and effective legislative process, with bills often moving quickly to law. Notably, contested votes have been rare, with only 361 bills drawing at least one Nay vote across all years combined – a testament to the council's generally harmonious working relationship.\n\nAs the data highlights the council's efforts to shape the city's development, it also underscores the importance of civic engagement and informed participation. By examining the council's legislative activity, residents can better understand the issues that affect their lives and communities. With this knowledge, Philadelphians can hold their elected officials accountable, advocate for their priorities, and influence the city's trajectory. By tracking legislation and engaging with the council's work, citizens can become more active and effective contributors to the city's governance, helping to build a more just, equitable, and vibrant Philadelphia for all.",
   "top_issues": [
     {
       "tag": "zoning",
@@ -6671,12 +6671,13 @@
     {
       "year": 2026,
       "is_partial": true,
-      "headline": "Philadelphia City Council Sees Unprecedented Productivity",
-      "narrative": "This year, Philadelphia City Council introduced 291 bills, a decrease of 11 from the previous year. But the real story is what got through - 175 bills became law, with 98% of those that made it to a final vote passing. The median time from introduction to law was 42 days, a pace that suggests the council is streamlining its process. Zoning, infrastructure, and planning dominated the agenda, with zoning topping the list at 110 bills. But some areas saw a significant drop in attention: planning bills decreased by 47, housing by 46, and land-use by 33, compared to the previous year. On the other hand, land use, development, and public safety saw a notable increase in attention. \n\nOne notable trend this year is the lack of controversy - every roll call was unanimous, with no bills drawing a single Nay vote. This could indicate a council in lockstep, but it's also possible that contentious issues were sidestepped or tabled. Either way, the lack of conflict is an unusual note in an otherwise active year.",
+      "headline": "Council Passes 175 Laws, Zoning Tops Agenda in 2026",
+      "narrative": "Philadelphia City Council wrapped up 2026 with a productive legislative year, passing 175 bills into law. The majority of these laws, 98%, were approved through a final vote, with only 4 failing to pass. Zoning dominated the agenda, with 110 bills introduced, followed closely by infrastructure and planning. In a shift from previous years, land use, development, and unknown issues saw significant increases, while planning, housing, and land-use issues declined. This trend may signal a shift in priorities among council members, but further analysis is needed to determine the causes behind these changes. Notably, every roll call vote this year was unanimous, indicating broad agreement among council members on key issues.",
       "key_themes": [
         "Zoning Dominates Agenda",
-        "Unprecedented Legislative Productivity",
-        "Public Safety Gains Attention"
+        "Land Use on the Rise",
+        "Unanimous Roll Calls",
+        "Council Passes 175 Laws"
       ],
       "stats": {
         "year": 2026,
@@ -6847,7 +6848,7 @@
         }
       ],
       "contested_bills": [],
-      "generated_at": "2026-12-19T14:02:28.666787Z"
+      "generated_at": "2026-12-20T22:11:23.477571Z"
     }
   ]
 }
